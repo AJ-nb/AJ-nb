@@ -8,12 +8,18 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const portfolio = 'https://aj-nb.github.io/AJ-nb/';
 const github = 'https://github.com/AJ-nb';
 const designSite = 'https://aj-nb.github.io/sun-yingjie-portfolio/';
+const portfolioLinks = [
+  { label: '完整设计作品集', en: 'Full design portfolio', url: designSite },
+  { label: '英文版', en: 'English edition', url: new URL('en/', designSite).href },
+  { label: '简历与下载', en: 'Résumé & downloads', url: new URL('resume/', designSite).href },
+  { label: '3D 制作档案', en: '3D archive', url: `${github}/3d-asset-archive` },
+];
 const title = '孙英杰的作品集';
 const intro = '我是孙英杰，一名工业与产品设计师。我做产品与空间设计，也用 3D 把方案变成可观看的画面，并开发工具，把能重复的制作步骤做成工作流。';
 const categories = {
-  design: { name: '产品与空间设计', en: 'Product & space', description: '工业产品、空间体验与品牌视觉。', archive: ['设计作品集 · 完整目录', designSite] },
+  design: { name: '产品与空间设计', en: 'Product & space', description: '工业产品、空间体验与品牌视觉。' },
   digital: { name: '数字产品', en: 'Digital products', description: '把设计规则落到可操作的网页和界面里。' },
-  cg: { name: '3D 与影像', en: '3D & motion', description: '从结构建模、材质与布光，到可播放的产品影像。', archive: ['3D 制作总档案', `${github}/3d-asset-archive`] },
+  cg: { name: '3D 与影像', en: '3D & motion', description: '从结构建模、材质与布光，到可播放的产品影像。' },
   tools: { name: '创意工具', en: 'Creative tools', description: '把灵感分析、素材整理和视觉生产串成工作流。' },
 };
 
@@ -116,6 +122,9 @@ function home() {
         <h1 id="hero-title">孙英杰<br>作品集<span class="period">。</span></h1>
         <p class="hero-intro">${intro}</p>
         <div class="hero-actions"><a class="button primary" href="#works">浏览作品 <span aria-hidden="true">↓</span></a><a class="text-link" href="#about">关于我</a></div>
+        <nav aria-label="更多作品入口">
+          <ul class="hero-links">${portfolioLinks.map(({ label, en, url }) => `<li><a href="${escape(url)}">${escape(label)} · <span lang="en">${escape(en)}</span> <span aria-hidden="true">↗</span></a></li>`).join('')}</ul>
+        </nav>
       </div>
       <figure class="hero-media">
         <a href="${projectPath(hero)}" class="hero-image" aria-label="查看${escape(hero.title)}案例">${image(hero.figures[0], { eager: true })}</a>
@@ -129,8 +138,7 @@ function home() {
     </section>
     <section class="about" id="about" aria-labelledby="about-title">
       <div><p class="eyebrow">ABOUT</p><h2 id="about-title">关于我</h2></div>
-      <div><p>我在设计、影像和工具开发之间工作。设计项目里，我关心物件怎么被使用、空间怎么被经过。3D 项目里，我用镜头检查产品结构和视觉叙事。工具项目里，我把这些制作步骤变成可以重做、修改和交接的流程。</p>
-      <ul class="about-links"><li><a href="${designSite}">浏览完整设计作品集 <span aria-hidden="true">↗</span></a></li><li><a href="${github}/3d-asset-archive">查看 3D 制作总档案 <span aria-hidden="true">↗</span></a></li><li><a href="${github}">查看 GitHub 主页 <span aria-hidden="true">↗</span></a></li></ul></div>
+      <div><p>我在设计、影像和工具开发之间工作。设计项目里，我关心物件怎么被使用、空间怎么被经过。3D 项目里，我用镜头检查产品结构和视觉叙事。工具项目里，我把这些制作步骤变成可以重做、修改和交接的流程。</p></div>
     </section>
   </main><script src="filters.js" defer></script>` });
 }
@@ -187,7 +195,9 @@ function readme() {
 
 ${intro}
 
-**[打开图文作品集 ↗](${portfolio})** · [完整设计作品集](${designSite}) · [3D 制作档案](${github}/3d-asset-archive)
+**[精选图文案例 · Selected work](${portfolio})**
+
+${portfolioLinks.map(({ label, en, url }) => `- [${label} · ${en}](${url})`).join('\n')}
 
 <a href="${portfolio}${projectPath(hero)}"><img src="${escape(markdownImage(hero.figures[0]))}" alt="${escape(hero.figures[0].alt)}" width="820"></a>
 
@@ -195,7 +205,7 @@ ${intro}
 
 ## 作品目录
 
-${Object.entries(categories).map(([key, category]) => `### ${category.name} · ${category.en}\n\n${category.description}\n\n${grid.filter(project => project.category === key).map(project => `- [${project.title}](${github}/AJ-nb/blob/main/${projectDoc(project)}) · ${project.status}`).join('\n')}${category.archive ? `\n\n[${category.archive[0]}](${category.archive[1]})` : ''}`).join('\n\n')}
+${Object.entries(categories).map(([key, category]) => `### ${category.name} · ${category.en}\n\n${category.description}\n\n${grid.filter(project => project.category === key).map(project => `- [${project.title}](${github}/AJ-nb/blob/main/${projectDoc(project)}) · ${project.status}`).join('\n')}`).join('\n\n')}
 
 各案例页包含项目背景、制作过程、结果和图像来源。独立研究、概念方案和开源工具在各自的案例中标明。
 `;

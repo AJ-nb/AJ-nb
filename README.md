@@ -2,7 +2,12 @@
 
 我是孙英杰，一名工业与产品设计师。我做产品与空间设计，也用 3D 把方案变成可观看的画面，并开发工具，把能重复的制作步骤做成工作流。
 
-**[打开图文作品集 ↗](https://aj-nb.github.io/AJ-nb/)** · [完整设计作品集](https://aj-nb.github.io/sun-yingjie-portfolio/) · [3D 制作档案](https://github.com/AJ-nb/3d-asset-archive)
+**[精选图文案例 · Selected work](https://aj-nb.github.io/AJ-nb/)**
+
+- [完整设计作品集 · Full design portfolio](https://aj-nb.github.io/sun-yingjie-portfolio/)
+- [英文版 · English edition](https://aj-nb.github.io/sun-yingjie-portfolio/en/)
+- [简历与下载 · Résumé & downloads](https://aj-nb.github.io/sun-yingjie-portfolio/resume/)
+- [3D 制作档案 · 3D archive](https://github.com/AJ-nb/3d-asset-archive)
 
 <a href="https://aj-nb.github.io/AJ-nb/projects/x7-max-axis-protocol/"><img src="https://raw.githubusercontent.com/AJ-nb/3d-asset-archive/main/projects/hbada-x7max/dimension/cover.jpg" alt="星轨白 X7 Max 位于深蓝摄影棚右侧的横版影片封面" width="820"></a>
 
@@ -19,8 +24,6 @@
 - [Arc’teryx · 山地性能场](https://github.com/AJ-nb/AJ-nb/blob/main/projects/design/arcteryx-window.md) · 团队设计 · 商业橱窗
 - [Periastra · 品牌策略与识别](https://github.com/AJ-nb/AJ-nb/blob/main/projects/design/periastra-identity.md) · 团队设计 · 识别方向
 
-[设计作品集 · 完整目录](https://aj-nb.github.io/sun-yingjie-portfolio/)
-
 ### 数字产品 · Digital products
 
 把设计规则落到可操作的网页和界面里。
@@ -36,8 +39,6 @@
 - [支撑轴 · 黑白调 X7 Max](https://github.com/AJ-nb/AJ-nb/blob/main/projects/cg/x7-max-axis-protocol.md) · 独立概念广告
 - [口袋云台相机 · 从白模到成片](https://github.com/AJ-nb/AJ-nb/blob/main/projects/cg/pocket-camera-cg.md) · 独立产品 CG 研究
 - [把海铺到墙边 · DJI ROMO P2](https://github.com/AJ-nb/AJ-nb/blob/main/projects/cg/romo-p2-the-last-fold.md) · 独立产品 CG 故事片
-
-[3D 制作总档案](https://github.com/AJ-nb/3d-asset-archive)
 
 ### 创意工具 · Creative tools
 

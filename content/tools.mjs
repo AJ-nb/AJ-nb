@@ -26,6 +26,7 @@ export default [
     links: [
       { label: '公开案例', url: 'https://aj-nb.github.io/sun-yingjie-portfolio/work/lensflow/' },
       { label: '源码', url: 'https://github.com/AJ-nb/lensflow' },
+      { label: '下载与版本记录 · Releases', url: 'https://github.com/AJ-nb/lensflow/releases' },
     ],
   },
   {

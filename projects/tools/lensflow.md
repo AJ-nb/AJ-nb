@@ -32,3 +32,4 @@ Lensflow · 创意工具 · 开源工具
 
 - [公开案例](https://aj-nb.github.io/sun-yingjie-portfolio/work/lensflow/)
 - [源码](https://github.com/AJ-nb/lensflow)
+- [下载与版本记录 · Releases](https://github.com/AJ-nb/lensflow/releases)
